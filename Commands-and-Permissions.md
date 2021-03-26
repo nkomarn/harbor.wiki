@@ -2,7 +2,7 @@
 ### `/harbor reload`
 Reloads the configuration to accept new changes- use this if you changed any settings or updated messages.
 
-### `/harbor forceskip`
+### `/forceskip`
 Forces the night to skip regardless of the time of day (or night). 
 
 ## ⚡ Permissions
